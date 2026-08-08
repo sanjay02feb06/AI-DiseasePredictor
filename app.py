@@ -16,7 +16,7 @@ try:
     api_key = os.getenv('GEMINI_API_KEY')
     if not api_key:
         # Fallback to hardcoded key (not recommended for production)
-        api_key ="AIzaSyDUiEL0P6erM-uTLLQlP9BzaL9Opyhgt9M"
+        print("GEMINI_API_KEY not found.")
     
     genai.configure(api_key=api_key)
     # The conversational assistant uses the Gemini model below when available.
